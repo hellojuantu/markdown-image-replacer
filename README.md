@@ -8,6 +8,8 @@ Replace image links in Markdown files and save the result as a ZIP or upload the
 [![License](https://img.shields.io/github/license/hellojuantu/markdown-image-replacer)](LICENSE)
 [![Tech Stack: Node.js, TypeScript, React](https://img.shields.io/badge/Tech%20Stack-Node.js%2C%20TypeScript%2C%20React-blue)](#tech-stack)
 
+English | [中文](README.zh-CN.md)
+
 ![Download a Markdown file and its images as a ZIP](demo/demo.png)
 
 ## Index
@@ -89,6 +91,8 @@ Open http://localhost:13001
    ```
 
 ## Usage Guide
+
+Use the language button in the top right to switch between English and Chinese. The browser remembers your choice.
 
 1. **Choose Mode**
    - GitHub: Upload to repo
