@@ -14,6 +14,7 @@ import SettingsModal from "./components/SettingsModal";
 import OutputModal from "./components/OutputModal";
 import LogDisplay from "./components/LogDisplay";
 import ControlsSection from "./components/ControlsSection";
+import LanguageSwitcher from "./components/LanguageSwitcher";
 import { useTranslation } from "react-i18next";
 
 // --- Main App Component ---
@@ -716,6 +717,7 @@ export default function MarkdownImageReplacer() {
           >
             ⚙️ <span className="btn-icon-text">{t("app.settings")}</span>
           </button>
+          <LanguageSwitcher />
         </div>
       </header>
 
