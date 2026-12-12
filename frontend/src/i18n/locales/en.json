@@ -65,12 +65,6 @@
     "copied": "Copied!",
     "copyFailed": "Copy Failed"
   },
-  "language": {
-    "switchToChinese": "Switch to Chinese",
-    "switchToEnglish": "Switch to English",
-    "chinese": "中",
-    "english": "EN"
-  },
   "logs": {
     "title": "Processing Logs",
     "copy": {

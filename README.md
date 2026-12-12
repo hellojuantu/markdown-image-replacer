@@ -1,6 +1,6 @@
 # Markdown Image Replacer
 
-⚡ A tool for replacing image links in Markdown files.
+Replace image links in Markdown files and save the result as a ZIP or upload the images to GitHub.
 
 [![Build Status](https://github.com/hellojuantu/markdown-image-replacer/actions/workflows/ci-build-before-merge.yml/badge.svg)](https://github.com/hellojuantu/markdown-image-replacer/actions)
 [![Docker Pulls (Backend)](https://img.shields.io/docker/pulls/barrylogen/markdown-image-replacer-backend)](https://hub.docker.com/r/barrylogen/markdown-image-replacer-backend)
@@ -8,9 +8,7 @@
 [![License](https://img.shields.io/github/license/hellojuantu/markdown-image-replacer)](LICENSE)
 [![Tech Stack: Node.js, TypeScript, React](https://img.shields.io/badge/Tech%20Stack-Node.js%2C%20TypeScript%2C%20React-blue)](#tech-stack)
 
-English | [中文](README.zh-CN.md)
-
-![screenshot](demo/demo.png)
+![Download a Markdown file and its images as a ZIP](demo/demo.png)
 
 ## Index
 
@@ -33,7 +31,7 @@ English | [中文](README.zh-CN.md)
 ## Tech Stack
 
 - Frontend: React + TypeScript
-- Backend: Node.js + TypeScript
+- Backend: Node.js + Express
 - Image: TinyPNG API (optional)
 
 ## Quick Start
@@ -44,7 +42,7 @@ English | [中文](README.zh-CN.md)
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/hellojuantu/markdown-image-replacer/refs/heads/main/docker/install_run.sh)"
 ```
 
-Access：http://localhost:13001
+Open http://localhost:13001
 
 
 ### One-Click Upgrade
