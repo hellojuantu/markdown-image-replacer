@@ -26,7 +26,7 @@ const LogDisplay: React.FC<LogDisplayProps> = ({
     if (!logContainerRef.current) return;
 
     const { scrollHeight, scrollTop, clientHeight } = logContainerRef.current;
-    const isAtBottom = scrollHeight - scrollTop - clientHeight < 100; // 增加阈值到 100
+    const isAtBottom = scrollHeight - scrollTop - clientHeight < 100;
 
     if (!isAutoScrolling) {
       setIsAtBottom(isAtBottom);

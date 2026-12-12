@@ -1,31 +1,24 @@
-# 依赖目录
 node_modules/
 
-# 构建输出
 frontend/dist/
 build/
 *.tsbuildinfo
 temp/
 logs/
 
-# 环境变量
 docker/.env
 
-# 日志
 logs/
 *.log
 
-# 编辑器配置
 .idea/
 .vscode/
 *.swp
 *.swo
 .DS_Store
 
-# 测试覆盖率
 coverage/
 
-# 临时文件
 *.tmp
 *.temp
 .temp/

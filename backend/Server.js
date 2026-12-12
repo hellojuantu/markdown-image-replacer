@@ -118,7 +118,7 @@ const corsOptions = {
         if (!origin || allowedOrigins.includes(origin)) {
           callback(null, true);
         } else {
-          logger.warn(`CORS: 拒绝来源: ${origin}`);
+          logger.warn(`CORS rejected origin ${origin}`);
           callback(new Error("Not allowed by CORS"));
         }
       }
